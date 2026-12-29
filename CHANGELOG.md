@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.0-rc.5
+
+- Keep the requested variant, recorded URL and selected item together when a crawl removed query parameters.
+- Show the number of parameter filters, Page availability and response completeness in the shared OpenLinx queries.
+- Explain how to replace a manual installation without retaining files from older versions.
+
 ## 0.1.0-rc.4
 
 - Distinguish a StoreBot check from item acceptance, a Googlebot visit and a customer checkout.

@@ -21,7 +21,11 @@ npx skills list --project
 
 Open a new session. Use `$seo-product-data` in Codex or `/seo-product-data` in Claude Code.
 
-For a specific version, open the [releases](https://github.com/bogzak/seo-product-data/releases), download `seo-product-data.zip` and verify it against `SHA256SUMS`. Extract the ZIP and copy the entire `seo-product-data` folder into `.agents/skills/` for Codex or `.claude/skills/` for Claude Code. If you extracted the folder next to your project, you can also install it from there.
+For a specific version, open the [releases](https://github.com/bogzak/seo-product-data/releases), download `seo-product-data.zip` and verify it against `SHA256SUMS`. Extract the ZIP into an empty folder. Place the entire `seo-product-data` folder in `.agents/skills/` for Codex or `.claude/skills/` for Claude Code.
+
+For a manual update, save your edits outside the skills directory. Move the previous skill folder out of that directory before installing the new one. Extracting over an old copy can leave retired files in place.
+
+If you extracted the folder next to your project, you can also install it from there.
 
 ```sh
 npx skills add ../seo-product-data --project --agent codex --agent claude-code
