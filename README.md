@@ -8,7 +8,7 @@ For Google Shopping, [separate StoreBot checks from item acceptance](references/
 
 > Here are the approved SKU list and a redacted feed. The same price appears on the page but a different size ends up in the basket. Identify the first divergence and a control to preserve.
 
-[Examples](examples/english.md) · [Audit guide](references/product-data.md)
+[Examples](examples/english.md) · [Audit guide](references/product-data.md) · [Browse all SEO skills for Google and Yandex](https://github.com/bogzak/seo-skills)
 
 ## Install
 
