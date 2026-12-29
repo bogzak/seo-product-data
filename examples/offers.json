@@ -1,0 +1,13 @@
+{
+  "stages": ["feed", "page", "markup", "cart"],
+  "cases": [{
+    "case": "blue-m-public",
+    "expected": {"sku":"B-M", "amount":"119.00", "currency":"EUR", "stock":"in_stock"},
+    "observed": {
+      "feed": {"sku":"B-M", "amount":"119", "currency":"EUR", "stock":"in_stock"},
+      "page": {"sku":"B-M", "amount":"119", "currency":"EUR", "stock":"in_stock"},
+      "markup": {"sku":"B-M", "amount":"99", "currency":"EUR", "stock":"in_stock"},
+      "cart": {"sku":"B-S", "amount":"109", "currency":"EUR", "stock":"in_stock"}
+    }
+  }]
+}

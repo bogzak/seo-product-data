@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO Product Data"
+  short_description: "Check product feeds, prices, stock and selected variants"
+  default_prompt: "Use $seo-product-data to compare the selected SKU, price and availability from the product feed through to the test cart."
